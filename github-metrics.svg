@@ -1,23 +1,21 @@
-name: Metrics
+name: 3D
 on:
-  schedule: [{cron: "0 0 * * *"}]
+  schedule: [{cron: "0 1 * * *"}]
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
-  metrics:
+  build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     steps:
-      - uses: lowlighter/metrics@latest
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          config_timezone: Europe/Paris
-          base: ""
-          config_display: large
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_languages: yes
-          plugin_languages_details: percentage
-          extras_css: |
-            h2 { color: #e8647c !important; }
-            h2 svg, .field svg { fill: #f4b04f !important; }
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A
+          git commit -m "3D" || exit 0
+          git push

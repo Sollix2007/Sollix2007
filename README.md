@@ -1,31 +1,35 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00BFFF&height=200&section=header&text=Sollix2007&fontSize=60&fontColor=ffffff" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=500&lines=Salut+%F0%9F%91%8B+moi+c'est+Sollix;Bienvenue+sur+mon+GitHub;J'apprends+et+je+cr%C3%A9e" alt="intro"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:8A2BE2&height=140&text=Sollix2007&fontSize=48&fontColor=ffffff" width="100%"/>
 
 </div>
 
-## 🚀 À propos de moi
+### Yo, moi c'est Sollix.
 
-- 🌱 J'apprends : **HTML, CSS, JavaScript**
-- 💻 Je travaille sur : **mes premiers projets**
-- 🎮 J'aime : **le code et les jeux vidéo**
+Quand je ne code pas, il y a de grandes chances que je sois en train de lire un manhwa en me disant « allez, un dernier chapitre ».
 
-## 🛠️ Mes outils
+---
 
-![HTML](https://img.shields.io/badge/HTML-8A2BE2?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-6A5ACD?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-00BFFF?style=for-the-badge&logo=javascript&logoColor=white)
+### Chapitre en cours : le chatbot des matériaux
 
-## 📊 Mes stats
+On travaille sur un chatbot capable de **classer des matériaux**. Tu lui parles d'un matériau, il t'aide à le ranger dans la bonne catégorie.
+
+`Statut : à suivre...`
+
+---
+
+### Mon équipement
+
+![Python](https://img.shields.io/badge/Python-0f0c29?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-4B1D8F?style=flat-square&logo=fastapi&logoColor=white)
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-8A2BE2?style=flat-square)
+
+---
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Sollix2007&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img src="https://streak-stats.demolab.com?user=Sollix2007&theme=tokyonight&hide_border=true"/>
+*Fin du chapitre. La suite au prochain commit.*
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:8A2BE2&height=100&section=footer" width="100%"/>

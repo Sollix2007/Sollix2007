@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Georgia,serif" text-anchor="middle">
+<defs>
+<linearGradient id="ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d2a6e"/><stop offset=".55" stop-color="#b4649a"/><stop offset="1" stop-color="#ffc49b"/></linearGradient>
+<radialGradient id="metal" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#56627a"/></radialGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#fff6b0"/><stop offset="1" stop-color="#fff6b0" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+.ile{animation:flotte 7s ease-in-out infinite}
+.luc{animation:vol 9s ease-in-out infinite}
+.et{animation:brille 3s ease-in-out infinite}
+.pg{animation:page 6s ease-in-out infinite}
+@keyframes flotte{50%{transform:translateY(-14px)}}
+@keyframes vol{0%,100%{transform:translate(440px,200px)}33%{transform:translate(540px,265px)}66%{transform:translate(430px,310px)}}
+@keyframes brille{50%{opacity:.2}}
+@keyframes page{50%{transform:translate(12px,-22px) rotate(14deg)}}
+</style>
+<rect width="800" height="560" rx="28" fill="url(#ciel)"/>
+<circle cx="660" cy="110" r="48" fill="#ffe9c4"/>
+<g class="et" fill="#fff"><circle cx="90" cy="80" r="3"/><circle cx="230" cy="150" r="2"/><circle cx="520" cy="60" r="2"/><circle cx="740" cy="220" r="3"/></g>
+<g class="ile">
+<path fill="#6b3f5e" d="M140 330L400 460L400 530L300 470L250 450Z"/>
+<path fill="#4d2b4d" d="M660 330L400 460L400 530L480 465L580 420Z"/>
+<path fill="#8fc7a2" d="M400 200L660 330L400 460L140 330Z"/>
+<path fill="#e8647c" d="M270 320l70 35-70 35-70-35z"/><path fill="#fff0dc" d="M200 355l70 35v18l-70-35zM340 355l-70 35v18l70-35z"/>
+<path fill="#f4b04f" d="M270 300l66 33-66 33-66-33z"/><path fill="#fff0dc" d="M204 333l66 33v18l-66-33zM336 333l-66 33v18l66-33z"/>
+<path fill="#2b2140" d="M242 285q28-30 56 0l8 50q-36 20-72 0z"/>
+<circle cx="270" cy="255" r="25" fill="#f3c6a0"/><path fill="#2b2140" d="M244 256q-2-38 34-33q24 5 18 34q-18-27-52-1z"/>
+<path fill="#fff" stroke="#2b2140" stroke-width="3" d="M236 302l34 10 34-10v28l-34 10-34-10zM270 312v28"/>
+<path fill="#e3ad72" d="M440 230l45 22-45 22-45-22z"/><path fill="#b97c47" d="M395 252l45 22v48l-45-22z"/><path fill="#8f5a32" d="M485 252l-45 22v48l45-22z"/>
+<ellipse cx="545" cy="345" rx="34" ry="10" opacity=".25"/><circle cx="545" cy="315" r="34" fill="url(#metal)"/>
+<g fill="#d9f6ff" fill-opacity=".55" stroke="#fff" stroke-width="2"><path d="M430 340l42 21-42 21-42-21z"/><path d="M388 361l42 21v42l-42-21zM472 361l-42 21v42l42-21z"/></g>
+</g>
+<g class="luc"><circle r="34" fill="url(#halo)"/><circle r="8" fill="#fffbe0"/></g>
+<g transform="translate(180 210)"><path class="pg" fill="#fff" d="M0 0l34-8 6 40-34 8z"/></g>
+<text x="300" y="70" font-size="42" font-style="italic" fill="#fff">L’île de Yacine</text>
+<text x="300" y="105" font-size="18" fill="#ffe9c4">on apprend aux machines à reconnaître la matière</text>
+</svg>

@@ -1,8 +1,7 @@
-![L’île de Yacine](ile.svg)
+### Ma ville de commits
 
-Salut, moi c'est Yacine (Sollix). Avec mes amis, on construit un chatbot IA qui classe des matériaux (Python, FastAPI, Oracle SQL), bientôt déployé sur un site.
+![Contributions en 3D](profile-3d-contrib/profile-season-animate.svg)
 
-> **Mon manhwa préféré : Parallel City**
-> Celui que je conseille avant tous les autres.
+### Ma boîte à outils
 
-![Metrics](github-metrics.svg)
+![Icônes](https://skillicons.dev/icons?i=python,fastapi,git,github,githubactions&theme=light)

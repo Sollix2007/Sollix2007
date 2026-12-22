@@ -1,35 +1,18 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:8A2BE2&height=140&text=Sollix2007&fontSize=48&fontColor=ffffff" width="100%"/>
-
+<img src="banner.svg" width="100%" alt="Yacine, alias Sollix"/>
 </div>
 
-### Yo, moi c'est Sollix.
+### À propos de moi
 
-Quand je ne code pas, il y a de grandes chances que je sois en train de lire un manhwa en me disant « allez, un dernier chapitre ».
+J’aime énormément les manhwa. Mon préféré : **Parallel City**.
 
----
+Ce GitHub rassemble mes projets universitaires.
 
-### Chapitre en cours : le chatbot des matériaux
+### En ce moment
 
-On travaille sur un chatbot capable de **classer des matériaux**. Tu lui parles d'un matériau, il t'aide à le ranger dans la bonne catégorie.
+| Projet | Technos | Statut |
+|---|---|---|
+| Chatbot qui classe des matériaux | Python, FastAPI, Oracle SQL | En cours |
+| Projet IA entre amis, bientôt sur un site | À préciser | En cours |
 
-`Statut : à suivre...`
-
----
-
-### Mon équipement
-
-![Python](https://img.shields.io/badge/Python-0f0c29?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-4B1D8F?style=flat-square&logo=fastapi&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-8A2BE2?style=flat-square)
-
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sollix2007&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-*Fin du chapitre. La suite au prochain commit.*
-
-</div>
+[Voir mon horloge en direct](https://sollix2007.github.io/Sollix2007/)

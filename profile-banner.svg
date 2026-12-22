@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="560" viewBox="0 0 1000 560">
+<defs>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#34414b"/><stop offset=".48" stop-color="#1d2932"/><stop offset="1" stop-color="#111820"/>
+  </linearGradient>
+  <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#344c55"/><stop offset="1" stop-color="#18262d"/>
+  </linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8ce8e0"/><stop offset="1" stop-color="#38b9b0"/>
+  </linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8ab8ff"/><stop offset="1" stop-color="#4b7fe3"/>
+  </linearGradient>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#8b9aa5" stroke-opacity=".08" stroke-width="1"/>
+  </pattern>
+</defs>
+<style>
+  text{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+  .muted{fill:#8b949e}.white{fill:#e6edf3}.cyan{fill:#79ddd4}
+  .small{font-size:12px;letter-spacing:1.5px}.label{font-size:13px;fill:#9daab4}
+  .line{fill:none;stroke:#45616a;stroke-width:1.5;stroke-dasharray:5 8}
+  .pulse{animation:pulse 3.6s ease-in-out infinite}
+  .float{animation:float 5s ease-in-out infinite}
+  .float2{animation:float 6.2s ease-in-out -2s infinite}
+  .orbit{transform-origin:740px 255px;animation:orbit 18s linear infinite}
+  .dash{stroke-dasharray:7 11;animation:dash 12s linear infinite}
+  @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  @keyframes dash{to{stroke-dashoffset:-180}}
+  @media (prefers-reduced-motion:reduce){.pulse,.float,.float2,.orbit,.dash{animation:none}}
+</style>
+
+<!-- transparent background: inherits GitHub's native dark surface -->
+<rect width="1000" height="560" fill="url(#grid)" opacity=".48"/>
+<path d="M0 120H1000M0 442H1000" stroke="#8b949e" stroke-opacity=".12"/>
+
+<!-- header -->
+<g transform="translate(54 52)">
+  <rect x="0" y="0" width="4" height="50" rx="2" fill="#79ddd4"/>
+  <text x="22" y="24" class="white" font-size="31" font-weight="650" letter-spacing="-1">Yacine</text>
+  <text x="23" y="48" class="muted" font-size="14">ELECTRICAL ENGINEERING  /  SOFTWARE  /  AI</text>
+  <circle cx="760" cy="23" r="4" fill="#3fb950" class="pulse"/>
+  <text x="775" y="28" class="muted" font-size="12" letter-spacing="1.2">BUILDING &amp; LEARNING</text>
+</g>
+
+<!-- left information -->
+<g transform="translate(58 165)">
+  <text class="cyan small" y="0">01 — PROFILE</text>
+  <text class="white" y="43" font-size="27" font-weight="600">Engineering meets code.</text>
+  <text class="muted" y="75" font-size="15">I like turning complex ideas into</text>
+  <text class="muted" y="98" font-size="15">useful, working systems.</text>
+  <path d="M0 127H310" stroke="#8b949e" stroke-opacity=".22"/>
+  <text class="label" y="159">FOCUS AREAS</text>
+  <g font-size="13">
+    <rect x="0" y="177" width="112" height="32" rx="16" fill="#1b2830" stroke="#38535a"/>
+    <text x="56" y="198" text-anchor="middle" class="white">Embedded</text>
+    <rect x="122" y="177" width="105" height="32" rx="16" fill="#1b2830" stroke="#38535a"/>
+    <text x="174" y="198" text-anchor="middle" class="white">Backend</text>
+    <rect x="0" y="220" width="92" height="32" rx="16" fill="#1b2830" stroke="#38535a"/>
+    <text x="46" y="241" text-anchor="middle" class="white">Applied AI</text>
+    <rect x="102" y="220" width="126" height="32" rx="16" fill="#1b2830" stroke="#38535a"/>
+    <text x="165" y="241" text-anchor="middle" class="white">Electronics</text>
+  </g>
+  <text class="label" y="299">TOOLBOX</text>
+  <g transform="translate(0 318)" font-size="13" font-weight="600">
+    <rect width="64" height="30" rx="7" fill="#17252c" stroke="#34515a"/><text x="32" y="20" text-anchor="middle" class="cyan">Python</text>
+    <rect x="73" width="42" height="30" rx="7" fill="#17252c" stroke="#34515a"/><text x="94" y="20" text-anchor="middle" class="white">C</text>
+    <rect x="124" width="53" height="30" rx="7" fill="#17252c" stroke="#34515a"/><text x="150" y="20" text-anchor="middle" class="white">Java</text>
+    <rect x="186" width="54" height="30" rx="7" fill="#17252c" stroke="#34515a"/><text x="213" y="20" text-anchor="middle" class="white">SQL</text>
+  </g>
+</g>
+
+<!-- center: isometric chip, soft grounding shadow -->
+<ellipse cx="615" cy="420" rx="188" ry="34" fill="#000" opacity=".35" filter="url(#shadow)"/>
+<g class="float" transform="translate(0 -2)">
+  <!-- traces behind chip -->
+  <g class="line dash" opacity=".8">
+    <path d="M475 267H400V223H350"/><path d="M747 278H820V231H875"/>
+    <path d="M490 360H420V396H365"/><path d="M740 365H824V408H878"/>
+  </g>
+  <!-- chip body isometric -->
+  <path d="M490 266L625 197L758 266L622 338Z" fill="url(#top)" stroke="#6a9294" stroke-width="1.5"/>
+  <path d="M490 266L622 338V390L490 318Z" fill="#17232b" stroke="#3a5c62"/>
+  <path d="M622 338L758 266V318L622 390Z" fill="#101a21" stroke="#35545a"/>
+  <path d="M510 267L625 210L738 267L622 327Z" fill="#21343b" stroke="#79ddd4" stroke-opacity=".65"/>
+  <path d="M510 267L622 327V355L510 295Z" fill="#192a31"/>
+  <path d="M622 327L738 267V295L622 355Z" fill="#14232a"/>
+  <!-- circuit paths on top -->
+  <g fill="none" stroke="#6fcfc7" stroke-width="2" stroke-linecap="round" opacity=".8">
+    <path d="M545 266L625 226L699 264"/><path d="M558 282L625 248L687 279"/>
+    <path d="M580 293L625 270L668 292"/>
+  </g>
+  <g fill="#9af2e9" filter="url(#glow)">
+    <circle cx="545" cy="266" r="3"/><circle cx="699" cy="264" r="3"/><circle cx="558" cy="282" r="3"/><circle cx="687" cy="279" r="3"/>
+  </g>
+  <!-- raised processor -->
+  <path d="M582 244L625 222L670 245L625 269Z" fill="#0d171d" stroke="#8de8df" stroke-width="1.4"/>
+  <path d="M582 244L625 269V292L582 267Z" fill="#1d353c" stroke="#4c8b89"/>
+  <path d="M625 269L670 245V268L625 292Z" fill="#13262d" stroke="#4c8b89"/>
+  <path d="M595 246L625 231L656 246L625 262Z" fill="url(#cyan)" opacity=".95"/>
+  <text x="625" y="251" text-anchor="middle" font-size="9" font-weight="800" fill="#10252a">Y</text>
+  <!-- pins -->
+  <g stroke="#79ddd4" stroke-width="2" stroke-linecap="round">
+    <path d="M515 279L515 301M532 288L532 310M549 297L549 319M566 306L566 328M583 315L583 337"/>
+    <path d="M657 319L657 341M674 310L674 332M691 301L691 323M708 292L708 314M725 283L725 305"/>
+  </g>
+</g>
+
+<!-- floating telemetry panels -->
+<g class="float2">
+  <rect x="755" y="158" width="190" height="94" rx="10" fill="#111a21" stroke="#34464e"/>
+  <text x="772" y="181" class="muted small" font-size="10">SYSTEM / STATUS</text>
+  <circle cx="779" cy="207" r="4" fill="#3fb950" class="pulse"/>
+  <text x="791" y="211" class="white" font-size="13">All systems learning</text>
+  <path d="M773 230L792 222L809 227L826 211L844 217L861 199L881 206L899 190L924 195" fill="none" stroke="#79ddd4" stroke-width="2"/>
+</g>
+<g class="float" opacity=".95">
+  <rect x="748" y="342" width="204" height="92" rx="9" fill="#111a21" stroke="#34464e"/>
+  <text x="764" y="364" class="muted small" font-size="10">FEATURED PROJECT</text>
+  <text x="764" y="387" class="white" font-size="14" font-weight="600">AI Feedback Platform</text>
+  <text x="764" y="408" class="cyan" font-size="11">Python · SQL · Web app</text>
+</g>
+
+<!-- orbiting nodes -->
+<g class="orbit">
+  <circle cx="740" cy="255" r="112" fill="none" stroke="#79ddd4" stroke-opacity=".18" stroke-dasharray="2 9"/>
+  <circle cx="740" cy="143" r="5" fill="#79ddd4" filter="url(#glow)"/>
+  <circle cx="852" cy="255" r="4" fill="#8ab8ff"/>
+  <circle cx="740" cy="367" r="3" fill="#79ddd4"/>
+</g>
+<g class="pulse">
+  <circle cx="455" cy="210" r="3" fill="#8ab8ff"/><circle cx="885" cy="305" r="3" fill="#79ddd4"/>
+  <circle cx="430" cy="425" r="2.5" fill="#79ddd4"/>
+</g>
+
+<!-- footer -->
+<g transform="translate(58 505)">
+  <path d="M0 0H884" stroke="#8b949e" stroke-opacity=".2"/>
+  <text y="29" class="muted" font-size="12" letter-spacing=".8">SOLLIX2007</text>
+  <text x="884" y="29" text-anchor="end" class="muted" font-size="12">MONTRÉAL, QC  ·  LEARNING BY BUILDING</text>
+</g>
+</svg>
